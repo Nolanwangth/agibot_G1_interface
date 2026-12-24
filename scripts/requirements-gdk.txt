@@ -1,0 +1,6 @@
+# RobotDds imports these even when no camera or trajectory is started.
+protobuf==3.12.4
+ruckig==0.14.0
+opencv-python==4.10.0.84
+pyzmq==26.2.0
+six==1.17.0

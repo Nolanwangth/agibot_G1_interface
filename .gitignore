@@ -1,0 +1,8 @@
+a2d_sdk/
+__pycache__/
+*.pyc
+*.log
+*.INFO*
+hal.txt
+camera.txt
+.venv/
